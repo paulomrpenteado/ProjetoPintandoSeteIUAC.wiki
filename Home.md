@@ -8,13 +8,11 @@
 
 [Impressionismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Impressionismo)
 
-[Pós_Impressionismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/"Pós Impressionismo")
+[Pós Impressionismo]
 
 [Modernismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Modernismo)
 
 [Surrealismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Surrealismo)
-
-[Juan Miró](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Juan Miró)
 
 [Cubismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Cubismo)
 
