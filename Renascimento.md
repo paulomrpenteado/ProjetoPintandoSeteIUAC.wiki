@@ -1,5 +1,7 @@
 # Escola: Renascimento
 
+Artistas:
+
 [Fra Angelico](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Fra-Angelico)
 
 [Giotto di Bondone](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Giotto-di-Bondone)
