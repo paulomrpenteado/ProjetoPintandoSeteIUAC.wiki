@@ -1,4 +1,4 @@
-## # Escolas
+# Escolas
 
 Renascimento
 
