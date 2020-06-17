@@ -2,7 +2,7 @@
 
 Renascimento
 
-Escola
+Barroco
 
 Simbolismo
 
