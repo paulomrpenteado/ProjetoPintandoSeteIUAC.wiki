@@ -1,6 +1,6 @@
 # Escolas
 
-Renascimento [Renascimento](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Renascimento)
+[Renascimento](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Renascimento)
 
 Barroco
 
