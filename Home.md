@@ -2,23 +2,22 @@
 
 [Renascimento](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Renascimento)
 
-Barroco
+[Barroco](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Barroco)
 
-Simbolismo
+[Simbolismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Simbolismo)
 
-Impressionismo
+[Impressionismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Impressionismo)
 
-Pós Impressionismo
+[Pós Impressionismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Pós Impressionismo)
 
-Modernismo
+[Modernismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Modernismo)
 
-Surrealismo
+[Surrealismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Surrealismo)
 
-Juan Miró
+[Juan Miró](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Juan Miró)
 
-Cubismo
+[Cubismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Cubismo)
 
-Realismo
+[Realismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Realismo)
 
-Expressionismo
-
+[Expressionismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Expressionismo)
