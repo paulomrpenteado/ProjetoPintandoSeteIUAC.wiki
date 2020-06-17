@@ -1,1 +1,1 @@
-### **Artista: Fra Angelico**
+# Artista: Fra Angelico
