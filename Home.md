@@ -8,7 +8,7 @@
 
 [Impressionismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Impressionismo)
 
-[Pós Impressionismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Pós Impressionismo)
+[Pós_Impressionismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/"Pós Impressionismo")
 
 [Modernismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Modernismo)
 
